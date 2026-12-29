@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png)
 
 - 🔭 I’m currently working as Product Security Engineer.
 
-- 🌱 I’m currently work and study :(
+- 🌱 I’m currently building FormSlate a fitness App
 
 - 👯 I’m looking to collaborate on **Too Busy To Collab right now**
 
